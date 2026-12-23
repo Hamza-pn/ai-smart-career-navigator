@@ -1,0 +1,62 @@
+.map { position: relative; width: 100%; max-width: 720px; margin: 0 auto; }
+svg { display: block; width: 100%; height: auto; overflow: visible;
+      font-family: "Work Sans", "Segoe UI", sans-serif; }
+
+/* ---------- chart ---------- */
+.disc { stroke: #2E6577; stroke-width: 1.5; }
+.ring { fill: none; stroke: #4A8396; stroke-width: 1.2; stroke-dasharray: 3 8; stroke-linecap: round; }
+.ring-label { fill: #A9C6CD; font-size: 21px; text-anchor: middle;
+              paint-order: stroke; stroke: #0E3443; stroke-width: 8px; }
+.tick { stroke: #4A8396; stroke-width: 1.5; }
+.field-arc { fill: none; stroke: #4A8396; stroke-width: 2; }
+.field-name { fill: #CFE0E2; font-size: 26px; text-anchor: middle;
+              font-family: "National Park", "Work Sans", sans-serif; font-weight: 700; }
+.field-name.short { display: none; }
+
+/* ---------- roles ---------- */
+.role { cursor: pointer; outline: none; transition: transform 900ms cubic-bezier(0.2, 0.9, 0.25, 1); }
+svg:not(.scored) .role { cursor: default; }
+.hit { fill: transparent; }
+.halo { fill: transparent; stroke: transparent; stroke-width: 2; transition: stroke 200ms; }
+.dot { fill: #6FA3B3; transition: fill 300ms; }
+.role.named .dot { fill: #EAF3F2; }
+.role.target .dot { fill: #FFC24B; }
+.role.target .halo { stroke: #FFC24B; }
+.role:hover .halo, .role:focus-visible .halo { stroke: #EAF3F2; }
+
+/* ---------- names ---------- */
+.labels { animation: appear 500ms 700ms both; pointer-events: none; }
+.name { fill: #EAF3F2; font-size: 27px; paint-order: stroke; stroke: #0E3443; stroke-width: 7px;
+        stroke-linejoin: round; }
+.name.target { fill: #FFC24B; font-weight: 700; }
+.leader { stroke: #A9C6CD; stroke-width: 1.2; }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- needle ---------- */
+.needle { transition: transform 1100ms cubic-bezier(0.3, 1.5, 0.5, 1); pointer-events: none; }
+.needle-front { fill: #FFC24B; }
+.needle-back { fill: #EAF3F2; }
+.needle-pin { fill: #071C26; }
+
+/* ---------- information box ---------- */
+.tip { position: absolute; transform: translate(-50%, calc(-100% - 20px)); min-width: 130px;
+       padding: 10px 14px; border-radius: 8px; background: #EAF3F2; color: #071C26;
+       font: 14px/1.45 "Work Sans", "Segoe UI", sans-serif; text-align: center; white-space: nowrap;
+       opacity: 0; pointer-events: none; transition: opacity 180ms; }
+.tip.under { transform: translate(-50%, 20px); }
+.tip.visible { opacity: 1; }
+.tip strong, .tip span { display: block; }
+
+@media (max-width: 640px) {
+  .field-name { font-size: 40px; }
+  .field-name.full { display: none; }
+  .field-name.short { display: inline; }
+  .name { font-size: 38px; stroke-width: 10px; }
+  .ring-label { font-size: 30px; }
+  .dot { r: 12px; }
+  .halo { r: 24px; }
+  .hit { r: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .role, .needle, .labels, .tip, .dot, .halo { transition: none; animation: none; }
+}

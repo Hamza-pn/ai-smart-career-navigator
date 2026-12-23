@@ -1,0 +1,138 @@
+/* Additions to the Streamlit theme. Main colours are in .streamlit/config.toml.
+   The style of the career map is in ui/career_map.css. */
+:root {
+  --night: #071C26;      /* page */
+  --panel: #0D2C3A;      /* raised areas */
+  --line: #24505F;
+  --text: #EAF3F2;
+  --quiet: #A9C6CD;
+  --brass: #FFC24B;      /* your target, main actions */
+  --sea: #6FE0BE;        /* skills you have */
+  --coral: #FF9F85;      /* skills you still need */
+}
+
+/* ---------- page ---------- */
+[data-testid="stApp"] { background: radial-gradient(1100px 760px at 72% 180px, #0F3B4C, var(--night) 72%)
+                                    var(--night); }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stMainBlockContainer"] { max-width: 1240px; padding-top: 2rem; }
+h1 { line-height: 1.05 !important; padding-top: 0 !important; text-wrap: balance; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] * {
+  color: var(--quiet) !important; opacity: 1; }
+[class*="st-key-card"] { background: var(--panel); }
+
+/* Main buttons are brass with dark text. */
+[data-testid="stFileUploaderDropzone"] { background: #0A2330; border: 1.5px dashed #5E93A4;
+                                         padding: 22px 18px; }
+[data-testid="stFileUploaderDropzone"] button,
+[data-testid="stBaseButton-primary"] { background: var(--brass) !important; border: 0 !important; }
+[data-testid="stFileUploaderDropzone"] button, [data-testid="stFileUploaderDropzone"] button *,
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primary"] * {
+  color: var(--night) !important; font-weight: 700; }
+[data-testid="stFileUploaderDropzone"] button:hover,
+[data-testid="stBaseButton-primary"]:hover { background: #FFD683 !important; }
+
+/* ---------- brand ---------- */
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-size: 1.125rem;
+         font-family: "National Park", "Work Sans", sans-serif; font-weight: 700; }
+.brand::before { content: ""; width: 32px; height: 32px; flex: none;
+                 background: url("app/static/compass.svg") center / contain no-repeat; }
+
+/* ---------- first page ---------- */
+.st-key-hero h1 { font-size: clamp(2.6rem, 5.2vw, 4.4rem) !important; }
+.st-key-hero h1 { padding-bottom: 1.25rem; }
+@media (min-width: 1440px) { .st-key-map_start { width: calc(100% + 96px) !important; max-width: none !important; } }
+.lead { font-size: 1.1875rem; line-height: 1.6; color: #CFE0E2; max-width: 33rem; margin: 0; }
+ol.route { list-style: none; margin: 40px 0 8px !important; padding: 0 !important; display: grid;
+           grid-template-columns: repeat(3, 1fr); }
+.route li { position: relative; margin: 0 !important; padding: 36px 32px 0 0 !important; }
+.route li::before { content: ""; position: absolute; left: 0; right: 0; top: 9px;
+                    border-top: 2px dashed #5E93A4; }
+.route li:last-child::before { display: none; }
+.route li::after { content: ""; position: absolute; left: 0; top: 0; width: 20px; height: 20px;
+                   border-radius: 50%; background: var(--night); border: 3px solid var(--brass);
+                   box-sizing: border-box; }
+.route li:last-child::after { background: var(--brass); }
+.route strong { display: block; font-size: 1.125rem; margin-bottom: 4px; }
+.route span { color: var(--quiet); line-height: 1.55; }
+
+/* ---------- target panel ---------- */
+.eyebrow { color: var(--brass); font-weight: 700; margin: 0; }
+.score { display: flex; align-items: center; gap: 24px; margin: 4px 0; }
+.dial { width: 148px; height: 148px; flex: none; border-radius: 50%; display: grid; place-items: center;
+        background: radial-gradient(closest-side, var(--night) 80%, transparent 81%),
+                    conic-gradient(var(--brass) var(--value), #1C4757 0); }
+.dial b { font: 700 2.75rem/1 "National Park", "Work Sans", sans-serif; color: var(--text); }
+.score p { margin: 0; line-height: 1.6; color: #CFE0E2; }
+[data-testid="stMetricValue"] { font-family: "National Park", "Work Sans", sans-serif; font-weight: 700; }
+
+/* ---------- skills ---------- */
+.gauge { display: flex; gap: 6px; margin: 4px 0 8px; }
+.gauge i { flex: 1; height: 14px; border-radius: 3px; box-sizing: border-box;
+           border: 2px solid var(--coral); }
+.gauge i.on { background: var(--sea); border-color: var(--sea); }
+ul.skills { list-style: none; margin: 0 0 12px !important; padding: 0 !important;
+            display: flex; flex-wrap: wrap; gap: 10px; }
+.skills li { margin: 0 !important; padding: 8px 14px !important; border-radius: 8px; font-size: 1rem;
+             line-height: 1.4; border: 1.5px solid; }
+.skills li::before { font-weight: 700; margin-right: 8px; }
+.skills small { font-size: 0.875rem; margin-left: 8px; color: var(--quiet); }
+.skills.have li { border-color: transparent; background: #154B4A; color: #D5FFF2; }
+.skills.have li::before { content: "\2713"; color: var(--sea); }
+.skills.need li { border-color: var(--coral); color: #FFE4DC; }
+.skills.need li::before { content: "+"; color: var(--coral); }
+.skills.extra li { border-color: #4A7C8D; border-style: dashed; color: var(--text); }
+.skills.extra li::before { content: "+"; color: var(--quiet); }
+
+/* ---------- match cards ---------- */
+.match { display: grid; gap: 4px; }
+.match .rank, .match .note { color: var(--quiet); font-size: 0.9375rem; }
+.match .role { font: 700 1.375rem/1.25 "National Park", "Work Sans", sans-serif; }
+.match .value { font: 700 2.5rem/1.2 "National Park", "Work Sans", sans-serif; color: var(--brass); }
+.meter { height: 8px; border-radius: 4px; background: #1C4757; overflow: hidden; }
+.meter i { display: block; height: 100%; background: var(--brass); }
+[class*="st-key-set_"] button:disabled { background: #1C4757 !important; border-color: transparent !important;
+                                         opacity: 1; }
+[class*="st-key-set_"] button:disabled * { color: var(--brass) !important; }
+
+/* ---------- roadmap ---------- */
+ol.roadmap { list-style: none; margin: 0 !important; padding: 8px 0 !important; }
+.roadmap li { position: relative; margin: 0 !important; padding: 0 0 36px 72px !important; }
+.roadmap li::before { content: ""; position: absolute; left: 22px; top: 48px; bottom: 0;
+                      border-left: 3px dashed #5E93A4; }
+.roadmap li:last-child { padding-bottom: 0 !important; }
+.roadmap li:last-child::before { display: none; }
+.roadmap .stop { position: absolute; left: 0; top: 0; width: 48px; height: 48px; border-radius: 50%;
+                 display: grid; place-items: center; box-sizing: border-box;
+                 font: 700 1.25rem/1 "National Park", "Work Sans", sans-serif;
+                 border: 3px solid var(--brass); color: var(--brass); background: var(--night); }
+.roadmap .goal .stop { background: var(--brass); }
+.roadmap .goal .stop::after { content: ""; width: 22px; height: 22px;
+                              background: var(--night); clip-path: polygon(0 0, 100% 28%, 22% 56%, 22% 100%, 0 100%); }
+.roadmap .optional .stop { border-style: dashed; }
+.roadmap .skill { font: 700 1.375rem/1.2 "National Park", "Work Sans", sans-serif; padding-top: 2px; }
+.roadmap .when { color: var(--quiet); margin: 4px 0 8px; }
+.roadmap p { margin: 0 0 4px; line-height: 1.6; max-width: 40rem; }
+
+/* ---------- keyboard focus and motion ---------- */
+button:focus-visible, a:focus-visible, summary:focus-visible, [role="tab"]:focus-visible {
+  outline: 3px solid var(--text) !important; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] { padding-top: 1.25rem; }
+  [data-testid="stHorizontalBlock"] { gap: 1.25rem; }
+  h1 { font-size: 2.3rem !important; }
+  ol.route { grid-template-columns: 1fr; gap: 24px; margin-top: 16px !important; }
+  .route li { padding: 0 0 0 40px !important; }
+  .route li::before { left: 9px; right: auto; top: 0; bottom: -24px; border-top: 0;
+                      border-left: 2px dashed #5E93A4; }
+  .route li:last-child::before { display: none; }
+  .dial { width: 116px; height: 116px; }
+  .dial b { font-size: 2.1rem; }
+  /* The list has the same weeks, in text that is easier to read on a phone. */
+  .st-key-timeline { display: none; }
+}

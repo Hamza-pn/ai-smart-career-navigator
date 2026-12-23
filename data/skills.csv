@@ -1,0 +1,94 @@
+skill,category,aliases,match_mode,level,weeks,topics,practice
+Python,Programming,python3|python programming,normal,1,4,"Variables, loops, functions, lists and dictionaries, files, classes",Build a command-line expense tracker
+Java,Programming,core java|java programming,normal,1,5,"Syntax, classes and objects, collections, exceptions",Build a library management system
+JavaScript,Programming,java script|es6|js,normal,1,4,"Variables, functions, arrays, DOM events, async requests",Build an interactive to-do list
+TypeScript,Programming,,normal,2,2,"Types, interfaces, generics, typed functions",Convert a small JavaScript project to TypeScript
+C,Programming,c language|c programming,list,1,4,"Pointers, arrays, structs, memory, files",Write a student record system using files
+C++,Programming,cpp|c plus plus,normal,1,5,"Classes, pointers, templates, STL containers",Build a console game with classes
+C#,Programming,c sharp|csharp,normal,1,4,"Classes, collections, LINQ, exceptions",Build a desktop notes application
+PHP,Programming,,normal,1,3,"Forms, sessions, functions, database access",Build a contact form that saves to a database
+R,Programming,r programming|r language|rstudio,list,1,3,"Vectors, data frames, dplyr, ggplot2",Analyse a public dataset and plot the results
+Kotlin,Programming,,normal,1,3,"Null safety, classes, collections, coroutines",Build a unit converter app
+Swift,Programming,swiftui,case,1,4,"Optionals, structs, closures, SwiftUI basics",Build a simple iOS habit tracker
+OOP,Computer Science,object oriented programming|object-oriented programming|object oriented|object-oriented,normal,1,2,"Classes, inheritance, encapsulation, polymorphism",Model a banking system with classes
+Data Structures,Computer Science,data structures and algorithms|data structures & algorithms|dsa,normal,2,6,"Arrays, linked lists, trees, hashing, sorting, searching",Solve 40 beginner and medium coding problems
+SQL,Data,mysql|postgresql|postgres|sql server|sqlite|structured query language,normal,1,3,"SELECT, JOIN, GROUP BY, subqueries, window functions",Answer 15 questions on a sample sales database
+Excel,Data,microsoft excel|ms excel|advanced excel,case,1,2,"Formulas, lookups, pivot tables, charts",Build a monthly sales report with pivot tables
+Power BI,Data,powerbi|power-bi,normal,2,3,"Data import, data model, DAX basics, reports",Build a sales dashboard with filters
+Tableau,Data,,normal,2,3,"Connecting data, calculated fields, dashboards",Publish a dashboard about a public dataset
+Pandas,Data,,normal,2,2,"DataFrames, filtering, groupby, merging, missing values",Clean a messy CSV file and summarise it
+NumPy,Data,,normal,2,1,"Arrays, indexing, broadcasting, vectorised maths",Rewrite loop-based calculations with arrays
+Matplotlib,Data,seaborn,normal,2,1,"Line, bar and scatter plots, labels, subplots",Make five charts that explain one dataset
+Data Visualization,Data,data visualisation|dashboards|dashboarding|data viz,normal,2,2,"Choosing a chart, labelling, colour, layout",Redesign three confusing charts
+Data Cleaning,Data,data preprocessing|data pre-processing|data wrangling|data preparation,normal,2,2,"Missing values, duplicates, outliers, data types",Clean a public dataset and record every change
+Statistics,Data,statistical analysis|probability|hypothesis testing,normal,1,5,"Averages, spread, probability, distributions, hypothesis tests",Compare two groups with a hypothesis test
+ETL,Data,elt|data pipeline|data pipelines|etl pipelines,normal,3,3,"Extract, transform, load, scheduling, error handling",Build a pipeline from a CSV or API to a database
+Data Warehousing,Data,data warehouse|snowflake|bigquery|redshift,normal,3,3,"Fact and dimension tables, star schema, partitions",Design a star schema for an online shop
+Apache Spark,Data,pyspark|spark sql,normal,3,4,"DataFrames, transformations, actions, partitions",Process a large CSV dataset with PySpark
+MongoDB,Data,nosql|mongo db,normal,2,2,"Documents, queries, indexes, aggregation",Store and search a product catalogue
+Database Design,Data,database management|dbms|data modeling|data modelling|normalization,normal,2,3,"ER diagrams, keys, normal forms, indexes",Design a database for a hospital
+Machine Learning,AI,ml algorithms|supervised learning|unsupervised learning,normal,2,6,"Regression, classification, clustering, evaluation, overfitting",Predict house prices and explain the errors
+Scikit-learn,AI,sklearn|scikit learn,normal,2,2,"Train/test split, pipelines, models, metrics",Compare three classifiers on one dataset
+Deep Learning,AI,neural networks|neural network|cnn|rnn|lstm,normal,3,6,"Neural networks, backpropagation, CNNs, training",Classify images with a small neural network
+TensorFlow,AI,keras,normal,3,3,"Tensors, Keras layers, training, saving models",Train a digit recognition model
+PyTorch,AI,torch,normal,3,3,"Tensors, autograd, modules, training loops",Train an image classifier with your own loop
+NLP,AI,natural language processing|text mining|nltk|spacy,normal,3,4,"Tokenisation, TF-IDF, embeddings, text classification",Build a spam message classifier
+Large Language Models,AI,llm|llms|generative ai|langchain|prompt engineering,normal,3,4,"Prompts, embeddings, retrieval, evaluation",Build a question-answering tool over your notes
+Computer Vision,AI,image processing|object detection|yolo,normal,3,4,"Image filters, features, CNNs, object detection",Count objects in a set of photos
+OpenCV,AI,open cv|cv2,normal,2,2,"Reading images, colour spaces, edges, contours",Build a document scanner
+MLOps,AI,model deployment|mlflow,normal,3,4,"Model versions, serving, monitoring, retraining",Deploy a model behind a small API
+HTML,Web,html5,normal,1,1,"Page structure, forms, semantic tags, accessibility",Build a personal profile page
+CSS,Web,css3|tailwind|bootstrap|tailwind css,normal,1,2,"Selectors, flexbox, grid, responsive design",Copy the layout of a page you like
+React,Web,react.js|reactjs|react js,case,2,4,"Components, props, state, hooks, routing",Build a weather app that uses an API
+Node.js,Web,nodejs|node js|express.js|expressjs,normal,2,3,"Modules, Express routes, middleware, async code",Build an API for a notes app
+Django,Web,django rest framework,normal,2,4,"Models, views, templates, forms, authentication",Build a blog with user login
+Flask,Web,fastapi,case,2,2,"Routes, templates, requests, JSON responses",Build a small API with three endpoints
+.NET,Web,asp.net|dotnet|.net core|asp.net core,normal,2,4,"ASP.NET Core, controllers, Entity Framework",Build a product management web app
+Spring Boot,Web,spring framework|springboot,normal,2,4,"Controllers, services, JPA, configuration",Build an API for a student system
+REST APIs,Web,rest api|restful api|restful apis|api development|web services,normal,2,2,"HTTP methods, status codes, JSON, authentication",Design and document an API
+Android,Mobile,android studio|android development|jetpack compose,normal,2,5,"Activities, layouts, navigation, storage",Build an offline notes app
+Flutter,Mobile,dart,normal,2,4,"Widgets, state, navigation, API calls",Build a recipe app for Android and iOS
+Git,Tools,github|gitlab|version control,normal,1,1,"Commits, branches, merging, pull requests",Put a project on GitHub with clear commits
+Linux,Infrastructure,ubuntu|unix|linux administration,normal,1,3,"File system, permissions, processes, services",Set up a web server on a Linux machine
+Shell Scripting,Infrastructure,bash|bash scripting|shell script|powershell,normal,2,2,"Variables, loops, pipes, scheduled jobs",Write a script that backs up a folder
+Docker,Infrastructure,containerization|docker compose,normal,2,2,"Images, containers, Dockerfile, volumes, Compose",Run a web app and database in containers
+Kubernetes,Infrastructure,k8s,normal,3,4,"Pods, deployments, services, configuration",Deploy a small app to a local cluster
+CI/CD,Infrastructure,ci cd|continuous integration|jenkins|github actions,normal,3,2,"Automated builds, tests, deployment stages",Add automatic tests to a GitHub project
+AWS,Infrastructure,amazon web services|ec2|aws cloud,normal,2,5,"Compute, storage, networking, access control",Host a static site and a small server
+Azure,Infrastructure,microsoft azure,normal,2,5,"Virtual machines, storage, networking, identity",Deploy a web app to the cloud
+Terraform,Infrastructure,infrastructure as code,normal,3,3,"Providers, resources, state, modules",Create a virtual machine from code
+Networking,Infrastructure,computer networks|tcp/ip|ccna|computer networking,normal,1,4,"IP addressing, subnets, DNS, routing, switching",Design a small office network in a simulator
+Network Security,Security,firewall|firewalls|vpn,normal,2,4,"Firewalls, VPNs, intrusion detection, segmentation",Write firewall rules for a small network
+Cybersecurity,Security,cyber security|information security|infosec,normal,2,5,"Threats, risk, authentication, incident response",Write a security checklist for a small business
+Ethical Hacking,Security,penetration testing|kali linux|pentesting,normal,3,5,"Reconnaissance, common web flaws, reporting",Complete beginner challenges in a legal practice lab
+SIEM,Security,splunk|log analysis,normal,3,3,"Log collection, alerts, investigation",Investigate a set of sample log files
+Troubleshooting,Infrastructure,technical support|it support|help desk|hardware troubleshooting,normal,1,2,"Diagnosis steps, hardware, drivers, documentation",Write fix guides for five common PC problems
+Software Testing,Quality,manual testing|test cases|quality assurance|unit testing,normal,1,3,"Test cases, test levels, bug reports",Write a test plan for a login page
+Selenium,Quality,test automation|automated testing|cypress,case,2,3,"Locators, waits, page objects, assertions",Automate tests for a login form
+Unity,Game Development,unity3d|unity 3d|unity engine,case,2,5,"Scenes, physics, scripts, animation, UI",Build and share a small 2D game
+Game Design,Game Development,level design|game mechanics|gameplay,normal,1,3,"Rules, goals, levels, difficulty, playtesting",Design a paper version of a small game and test it
+3D Modeling,Game Development,3d modelling|3d modeler|blender,normal,2,4,"Meshes, materials, textures, lighting, export",Model and texture three objects for a game
+Embedded Systems,Hardware,microcontrollers|arduino|embedded c|esp32,normal,2,5,"GPIO, timers, interrupts, serial communication",Build a temperature monitor
+IoT,Hardware,internet of things|raspberry pi|mqtt,normal,2,4,"Sensors, MQTT, connectivity, dashboards",Send sensor readings to a web dashboard
+Figma,Design,,normal,1,2,"Frames, components, auto layout, prototypes",Design the screens of a mobile app
+UI Design,Design,user interface design|ui/ux|ui/ux design|ui ux,normal,1,3,"Layout, type, colour, spacing, components",Redesign the home screen of an app
+UX Research,Design,user research|usability testing|user experience,normal,2,3,"Interviews, personas, user journeys, usability tests",Test an app with five people and list the problems
+Wireframing,Design,wireframes|wireframe|prototyping,normal,1,1,"Low-fidelity sketches, user flows, prototypes",Sketch and connect five screens
+Photoshop,Design,adobe photoshop,normal,1,3,"Layers, masks, retouching, export settings",Design three social media posts
+Illustrator,Design,adobe illustrator,case,1,3,"Shapes, pen tool, type, vector export",Design a logo and its variations
+Typography,Design,,normal,1,1,"Typefaces, hierarchy, spacing, pairing",Set one page of text in three styles
+Branding,Design,brand identity|logo design,normal,2,2,"Logo, colour palette, voice, guidelines",Create a two-page brand guide
+SEO,Marketing,search engine optimization|search engine optimisation,normal,1,3,"Keywords, page titles, links, site structure",Audit one website and suggest ten fixes
+Google Analytics,Marketing,ga4|web analytics,normal,2,2,"Events, traffic sources, reports, goals",Write a one-page report on website traffic
+Social Media Marketing,Marketing,social media|social media management|facebook ads|meta ads,normal,1,3,"Audience, content calendar, adverts, reporting",Plan one month of posts for a small business
+Content Writing,Marketing,copywriting|blog writing|content creation,normal,1,2,"Audience, structure, headlines, editing",Write and edit four short articles
+Google Ads,Marketing,ppc|google adwords|search ads,normal,2,2,"Campaigns, keywords, bidding, conversion tracking",Plan a search campaign with a small budget
+Agile,Business,scrum|kanban|agile methodology|sprint planning,normal,1,1,"Sprints, backlog, stand-ups, reviews",Run a two-week sprint for a group project
+Jira,Business,trello|asana,normal,1,1,"Issues, boards, sprints, reports",Track a group project on a board
+Project Management,Business,project planning|project coordination|risk management,normal,2,4,"Scope, schedule, budget, risk, stakeholders",Write a full plan for a small project
+Requirements Analysis,Business,requirements gathering|requirement gathering|requirement analysis|user stories,normal,2,3,"Interviews, user stories, acceptance criteria",Write requirements for a booking system
+Process Modeling,Business,bpmn|process mapping|business process|uml|process modelling,normal,2,2,"Flowcharts, BPMN, UML use cases",Map the process of a university admission
+Communication,Soft Skills,communication skills|presentation skills|public speaking|written communication,normal,1,2,"Clear writing, presenting, active listening",Present a project in five minutes
+Teamwork,Soft Skills,team work|collaboration|team player,normal,1,1,"Shared goals, feedback, dividing work",Complete a group project with clear roles
+Problem Solving,Soft Skills,problem-solving|analytical skills|critical thinking,normal,1,2,"Breaking down problems, testing ideas, reviewing results",Explain how you solved three real problems
+Leadership,Soft Skills,team lead|team leader|leading a team,normal,2,2,"Planning, delegation, feedback, decisions",Lead a small group task and review it

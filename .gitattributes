@@ -1,0 +1,2 @@
+# Keep the Windows line endings of start.bat; CMD needs them.
+*.bat -text

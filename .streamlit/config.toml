@@ -1,0 +1,40 @@
+[server]
+maxUploadSize = 10            # megabytes
+showEmailPrompt = false       # starts at once, without asking for an email address
+enableStaticServing = true    # lets the page use the fonts in the static folder
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"        # hides the Deploy button
+
+[theme]
+base = "dark"
+primaryColor = "#FFC24B"
+backgroundColor = "#071C26"
+secondaryBackgroundColor = "#123848"
+textColor = "#EAF3F2"
+borderColor = "#24505F"
+blueBackgroundColor = "#123848"    # the box of an information message
+blueTextColor = "#EAF3F2"
+font = "'Work Sans', 'Segoe UI', sans-serif"
+headingFont = "'National Park', 'Work Sans', sans-serif"
+headingFontWeights = [700, 700, 700]
+headingFontSizes = ["3rem", "1.75rem", "1.4rem"]
+baseRadius = "8px"
+
+[[theme.fontFaces]]
+family = "Work Sans"
+url = "app/static/WorkSans-Regular.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Work Sans"
+url = "app/static/WorkSans-Bold.ttf"
+weight = 700
+
+[[theme.fontFaces]]
+family = "National Park"
+url = "app/static/NationalPark-Bold.ttf"
+weight = 700
