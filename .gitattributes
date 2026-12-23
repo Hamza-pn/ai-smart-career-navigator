@@ -1,2 +1,5 @@
 # Keep the Windows line endings of start.bat; CMD needs them.
 *.bat -text
+# Never change the bytes of these files.
+*.pdf binary
+*.ttf binary
