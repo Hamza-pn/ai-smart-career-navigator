@@ -19,8 +19,9 @@ The results are guidance only. They do not guarantee employment.
 
 You need a Windows computer.
 
-1. Install Python 3.10 or newer from https://www.python.org/downloads/. On the first
-   screen of the installer, choose "Add python.exe to PATH".
+1. Install Python 3.14 from https://www.python.org/downloads/windows/ (choose "Windows
+   installer (64-bit)"). On its first screen, choose "Add python.exe to PATH". The app
+   needs Python 3.10 or newer, and it was tested with 3.12 and 3.14.
 2. On this GitHub page, click the green **Code** button and choose **Download ZIP**.
 3. Right-click the ZIP file, choose **Extract All**, and extract it to the Desktop.
 4. Open the extracted folder and double-click `start.bat`. Windows may show a warning,
