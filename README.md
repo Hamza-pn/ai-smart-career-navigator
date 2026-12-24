@@ -19,13 +19,17 @@ The results are guidance only. They do not guarantee employment.
 
 You need a Windows computer.
 
-1. Install Python 3.14 from https://www.python.org/downloads/windows/ (choose "Windows
-   installer (64-bit)"). On its first screen, choose "Add python.exe to PATH". The app
-   needs Python 3.10 or newer, and it was tested with 3.12 and 3.14.
-2. On this GitHub page, click the green **Code** button and choose **Download ZIP**.
-3. Right-click the ZIP file, choose **Extract All**, and extract it to the Desktop.
-4. Open the extracted folder and double-click `start.bat`. Windows may show a warning,
-   because the file came from the internet: choose **More info**, then **Run anyway**.
+1. On this GitHub page, click the green **Code** button and choose **Download ZIP**.
+2. Right-click the ZIP file, choose **Extract All**, and extract it to the Desktop.
+3. Open the extracted folder and double-click `python-3.14.6-amd64.exe` to install Python.
+   On its first screen, tick **Add python.exe to PATH**, then click **Install Now**. Skip
+   this step if the computer already has Python 3.10 or newer.
+4. Double-click `start.bat`. Windows may show a warning, because the file came from the
+   internet: choose **More info**, then **Run anyway**.
+
+`python-3.14.6-amd64.exe` is the official, unchanged installer from
+https://www.python.org/downloads/release/python-3146/. The app was tested with Python
+3.12 and 3.14.
 
 The first start installs the libraries, so it needs the internet and can take several
 minutes. After that, `start.bat` only starts the app and opens the browser. Close its
@@ -58,6 +62,7 @@ of the samples on the first page.
 
 | Path | Purpose |
 |---|---|
+| `python-3.14.6-amd64.exe` | Official Python installer for 64-bit Windows |
 | `start.bat` | Double-click to install (first time) and start the app |
 | `main.py` | Run it in VS Code to install (first time) and start the app |
 | `app.py` | The Streamlit dashboard; `main.py` and `start.bat` start it |

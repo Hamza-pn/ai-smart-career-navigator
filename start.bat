@@ -44,7 +44,8 @@ goto failed
 
 :no_python
 echo Python 3.10 or newer was not found.
-echo Install it from https://www.python.org/downloads/ and choose "Add python.exe to PATH".
+echo To install it, double-click python-3.14.6-amd64.exe in this folder.
+echo On its first screen, tick "Add python.exe to PATH". Then click "Install Now".
 echo Then double-click start.bat again.
 goto failed
 

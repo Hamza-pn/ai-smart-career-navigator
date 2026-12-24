@@ -3,3 +3,4 @@
 # Never change the bytes of these files.
 *.pdf binary
 *.ttf binary
+*.exe binary
